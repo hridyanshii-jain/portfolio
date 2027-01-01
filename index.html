@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hridyanshi Jain | AI/ML Developer & Data Analyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #09090b;
+            --panel: rgba(24, 24, 27, 0.7);
+            --primary: #8b5cf6;
+            --accent: #00d2ff;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --border: rgba(139, 92, 246, 0.2);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            background-image: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.15) 0%, transparent 50%);
+        }
+        .container { max-width: 1150px; margin: 0 auto; padding: 0 24px; }
+
+        /* Navbar */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 0; position: sticky; top: 0; backdrop-filter: blur(12px);
+            background: rgba(9, 9, 11, 0.75); z-index: 10; border-bottom: 1px solid var(--border);
+        }
+        .logo { font-weight: 800; font-size: 1.3rem; color: #c084fc; }
+        .nav-links { display: flex; gap: 26px; }
+        .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; transition: 0.3s; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--text); }
+
+        /* Hero */
+        .hero { padding: 90px 0 50px; text-align: center; }
+        .hero h1 {
+            font-size: 3.4rem; font-weight: 800; letter-spacing: -1px;
+            background: linear-gradient(to right, #c084fc, #00d2ff);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 14px;
+        }
+        .hero .tagline { color: var(--muted); font-size: 1.15rem; max-width: 720px; margin: 0 auto 30px; }
+        .hero-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            padding: 13px 26px; border-radius: 12px; font-weight: 600;
+            text-decoration: none; transition: 0.3s; font-size: 0.98rem;
+        }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-primary:hover { background: #7c3aed; transform: translateY(-2px); }
+        .btn-outline { border: 1px solid var(--border); color: var(--text); }
+        .btn-outline:hover { background: rgba(139, 92, 246, 0.1); }
+
+        /* Sections */
+        section { padding: 65px 0; }
+        .section-title {
+            font-size: 1.9rem; font-weight: 700; margin-bottom: 36px;
+            display: flex; align-items: center; gap: 12px;
+        }
+        .section-title::before {
+            content: ''; width: 4px; height: 26px; background: var(--primary); border-radius: 2px;
+        }
+
+        /* Project Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+        .card {
+            background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
+            padding: 26px; transition: 0.3s; backdrop-filter: blur(12px);
+        }
+        .card:hover { transform: translateY(-6px); border-color: var(--primary); box-shadow: 0 15px 40px rgba(139, 92, 246, 0.15); }
+        .card h3 { font-size: 1.2rem; margin-bottom: 6px; color: #c084fc; }
+        .card .tech { font-size: 0.82rem; color: var(--accent); margin-bottom: 10px; font-weight: 500; }
+        .card p { color: var(--muted); font-size: 0.93rem; }
+        .card img { width: 100%; border-radius: 10px; margin-bottom: 14px; border: 1px solid var(--border); }
+
+        /* Skills */
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill {
+            background: rgba(139, 92, 246, 0.1); border: 1px solid var(--border);
+            padding: 7px 15px; border-radius: 20px; font-size: 0.88rem; color: var(--text);
+        }
+
+        /* Divider between tracks */
+        .divider {
+            height: 1px; background: linear-gradient(to right, transparent, var(--border), transparent);
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px 0; color: var(--muted); border-top: 1px solid var(--border); font-size: 0.9rem; }
+        footer a { color: #c084fc; text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.3rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center; width:100%;">
+            <div class="logo">HJ</div>
+            <div class="nav-links">
+                <a href="#projects">Projects</a>
+                <a href="#data">Data Dashboards</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- Hero -->
+        <section class="hero">
+            <h1>Hridyanshi Jain</h1>
+            <p class="tagline">
+                AI/ML Developer & Data Analyst — I build LLM-powered applications (RAG, fine-tuning) and design Power BI dashboards that turn raw data into actionable business insights.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="assets/resume.pdf" download class="btn btn-outline">Download Resume</a>
+                <a href="https://github.com/hridyanshii-jain" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+        </section>
+
+        <!-- AI/ML Projects -->
+        <section id="projects">
+            <h2 class="section-title">AI / ML Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>ResumAI</h3>
+                    <div class="tech">Flask · MySQL · LangChain · Groq API</div>
+                    <p>Full-stack AI resume analyzer with structured JSON output, match scoring, and an AI mock interviewer with voice input and automated evaluation.</p>
+                </div>
+                <div class="card">
+                    <h3>Agentic RAG</h3>
+                    <div class="tech">LangGraph · ChromaDB · Tavily · Groq</div>
+                    <p>Self-correcting RAG system routing queries between local docs and web search, with a Document Grader and Query Rewriter loop.</p>
+                </div>
+                <div class="card">
+                    <h3>LegalEase – LoRA Fine-Tuning</h3>
+                    <div class="tech">Hugging Face · PEFT · QLoRA · Mistral-7B</div>
+                    <p>Fine-tuned Mistral-7B with QLoRA for legal clause extraction, reducing GPU memory by 70% on a T4.</p>
+                </div>
+                <div class="card">
+                    <h3>Nexora – Enterprise AI Copilot</h3>
+                    <div class="tech">FastAPI · Scikit-learn · RAG · n8n</div>
+                    <p>Business copilot combining ML sales prediction with RAG document querying and automated workflows.</p>
+                </div>
+                <div class="card">
+                    <h3>EchoScript</h3>
+                    <div class="tech">Streamlit · Whisper · Audio Processing</div>
+                    <p>Speech-to-text application with an interactive Streamlit UI and real-time transcription output.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Data Analytics Projects -->
+        <section id="data">
+            <h2 class="section-title">Data Analytics Dashboards</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="assets/airbnb.png" alt="Airbnb Dashboard">
+                    <h3>Airbnb Listings & Pricing Analysis</h3>
+                    <div class="tech">Power BI · DAX · SQL</div>
+                    <p>Analyzed 42K+ listings across 10 European cities; delivered pricing and guest satisfaction insights.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/superstore.png" alt="Superstore Dashboard">
+                    <h3>Superstore Sales & Profit Dashboard</h3>
+                    <div class="tech">Power BI · Excel · SQL</div>
+                    <p>Executive dashboard tracking 2.30M sales, 286.40K profit, 38K units, and consumer segment share.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/library.png" alt="Library Dashboard">
+                    <h3>Library Management System – Live SQL & Power BI</h3>
+                    <div class="tech">Python · Streamlit · MySQL · Power BI</div>
+                    <p>End-to-end pipeline where user data saved in MySQL feeds a live Power BI dashboard with KPIs and genre-wise charts.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill">Python</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Pandas</span>
+                <span class="skill">NumPy</span>
+                <span class="skill">Scikit-learn</span>
+                <span class="skill">Power BI</span>
+                <span class="skill">Excel</span>
+                <span class="skill">LangChain</span>
+                <span class="skill">LangGraph</span>
+                <span class="skill">RAG</span>
+                <span class="skill">LoRA / QLoRA</span>
+                <span class="skill">Hugging Face</span>
+                <span class="skill">Flask</span>
+                <span class="skill">FastAPI</span>
+                <span class="skill">MySQL</span>
+                <span class="skill">ChromaDB</span>
+                <span class="skill">Git / GitHub</span>
+                <span class="skill">Streamlit</span>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2 class="section-title">Get in Touch</h2>
+            <p style="color: var(--muted); margin-bottom: 22px;">Open to entry-level AI/ML Developer and Data Analyst roles.</p>
+            <div class="hero-buttons" style="justify-content:flex-start;">
+                <a href="mailto:hridyanshijain5@gmail.com" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://github.com/hridyanshii-jain" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/hridyanshii-jain" target="_blank" class="btn btn-outline"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Hridyanshi Jain · Built with ❤️ & code</p>
+    </footer>
+
+</body>
+</html>
